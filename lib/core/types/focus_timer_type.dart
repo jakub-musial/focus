@@ -1,0 +1,4 @@
+enum FocusTimerType {
+  countdown,
+  stopwatch,
+}
